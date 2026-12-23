@@ -1,0 +1,76 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "magickoi",
+  "version": "0.6.0",
+  "description": "Create AI videos, product photos, consistent characters, voiceovers, lip-sync and short films using your MagicKoi account.",
+  "author": {
+    "name": "MagicKoi",
+    "email": "support@magickoi.com",
+    "url": "https://magickoi.com"
+  },
+  "homepage": "https://magickoi.com",
+  "repository": "https://github.com/exdg666/magickoi-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "ai video generator",
+    "video generation",
+    "text to video",
+    "image to video",
+    "animate photo",
+    "ai image generator",
+    "image editing",
+    "product photography",
+    "ugc ads",
+    "video ads",
+    "ai avatar",
+    "consistent characters",
+    "storyboard",
+    "short film",
+    "voiceover",
+    "text to speech",
+    "voice design",
+    "voice cloning",
+    "lip sync",
+    "music generation",
+    "sound effects",
+    "captions",
+    "subtitles",
+    "transcription",
+    "reels",
+    "youtube shorts",
+    "tiktok videos",
+    "background removal",
+    "image upscaler",
+    "brand kit"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "MagicKoi",
+        "shortDescription": "Create AI videos & images",
+        "longDescription": "Turn a product photo into studio ads, a script into a multi-shot short film, or a portrait into a talking video directly in chat. Generate and edit high-resolution images, upscale photos, remove backgrounds, save reusable characters and voices, produce voiceovers and lip-sync dialogue, add music and captions, and assemble finished MP4 videos. Sign in with your MagicKoi account; generations use your account credits and failed jobs are refunded automatically.",
+        "developerName": "MagicKoi",
+        "category": "Creativity",
+        "capabilities": [
+          "Generate and edit AI images, product photos, upscales and background removal",
+          "Create AI videos from text, photos or reference footage",
+          "Save reusable consistent characters and voices",
+          "Generate voiceovers, custom voices, lip-sync talking videos and music",
+          "Plan multi-shot storyboards, add captions and assemble finished MP4 films"
+        ],
+        "websiteURL": "https://magickoi.com",
+        "supportURL": "https://magickoi.com/contact",
+        "privacyPolicyURL": "https://magickoi.com/privacy",
+        "termsOfServiceURL": "https://magickoi.com/terms",
+        "defaultPrompt": [
+          "Turn this product photo into three studio shots for my online store.",
+          "Create a 10-second vertical UGC video ad with voiceover and captions.",
+          "Design a reusable character sheet and animate a 3-shot short film."
+        ],
+        "brandColor": "#D97757",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "magickoi",
+  "version": "0.6.0",
+  "description": "AI media studio — generate and edit images, videos, voiceovers, lip-sync clips, music, captions, consistent characters, UGC ads, product shoots, and multi-shot films using your MagicKoi account.",
+  "author": {
+    "name": "MagicKoi"
+  },
+  "homepage": "https://magickoi.com",
+  "repository": "https://github.com/exdg666/magickoi-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "image-generation",
+    "video-generation",
+    "product-photography",
+    "ugc-ads",
+    "video-ads",
+    "characters",
+    "voiceover",
+    "lip-sync",
+    "short-film",
+    "captions"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "MagicKoi",
+    "shortDescription": "AI videos, images & audio",
+    "category": "Design"
+  }
+}

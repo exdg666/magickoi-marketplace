@@ -1,0 +1,18 @@
+{
+  "id": "magickoi",
+  "name": "MagicKoi",
+  "description": "AI media studio — generate and edit images, videos, voiceovers, lip-sync talking clips, music, captions, consistent characters, UGC ads, product shoots and multi-shot films.",
+  "version": "0.6.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  },
+  "mcpServers": {
+    "magickoi": {
+      "transport": "streamable-http",
+      "url": "https://magickoi.com/mcp",
+      "auth": "oauth"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "magickoi-marketplace",
+  "description": "AI media studio plugins for Claude and Claude Code — images, video, voiceovers, lip-sync, consistent characters, UGC ads, product shoots, and short films via MagicKoi.",
+  "version": "1.0.0",
+  "owner": {
+    "name": "MagicKoi",
+    "email": "support@magickoi.com"
+  },
+  "metadata": {
+    "description": "MagicKoi: generate images, videos, speech and short films with leading AI models from Claude."
+  },
+  "plugins": [
+    {
+      "name": "magickoi",
+      "source": "./plugins/magickoi",
+      "description": "Turn product photos into studio shots, video ads, UGC clips, and multi-shot short films for TikTok, Instagram Reels and YouTube Shorts. Generate and edit images (Nano Banana 2, GPT Image 2, Seedream 5.5, FLUX.2 Pro) and videos (Seedance 2.5, Seedance 2.0, Kling 4.0, MiniMax H3), plus consistent characters, voiceovers, voice cloning, lip-sync, music, captions and background removal using your MagicKoi credits. After adding, open the plugin's Connectors tab and sign in to MagicKoi.",
+      "version": "0.6.0",
+      "author": {
+        "name": "MagicKoi",
+        "email": "support@magickoi.com",
+        "url": "https://magickoi.com"
+      },
+      "repository": "https://github.com/exdg666/magickoi-marketplace",
+      "homepage": "https://magickoi.com",
+      "license": "MIT",
+      "category": "creative",
+      "keywords": [
+        "ai-video-generator",
+        "video-generation",
+        "text-to-video",
+        "image-to-video",
+        "ai-image-generator",
+        "image-generation",
+        "image-editing",
+        "product-photography",
+        "product-videos",
+        "ugc-ads",
+        "video-ads",
+        "social-media-content",
+        "short-form-video",
+        "ai-avatar",
+        "consistent-characters",
+        "short-film",
+        "storyboard",
+        "voiceover",
+        "text-to-speech",
+        "voice-cloning",
+        "lip-sync",
+        "music-generation",
+        "captions",
+        "subtitles",
+        "background-removal",
+        "image-upscaler",
+        "brand-assets",
+        "magickoi"
+      ]
+    }
+  ]
+}

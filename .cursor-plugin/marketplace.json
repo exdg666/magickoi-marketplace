@@ -1,0 +1,17 @@
+{
+  "name": "magickoi-marketplace",
+  "owner": {
+    "name": "MagicKoi",
+    "email": "support@magickoi.com"
+  },
+  "metadata": {
+    "description": "MagicKoi plugins for Cursor — generate and edit images, videos, speech, music and short films."
+  },
+  "plugins": [
+    {
+      "name": "magickoi",
+      "source": "plugins/magickoi",
+      "description": "Generate and edit on-brand images, videos, voiceovers, lip-sync talking clips, music and multi-shot films via MagicKoi."
+    }
+  ]
+}

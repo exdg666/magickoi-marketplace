@@ -1,0 +1,25 @@
+{
+  "name": "magickoi-marketplace",
+  "description": "AI media studio plugins for Codex and Agents — images, video, voiceovers, lip-sync, consistent characters, UGC ads, product shoots, and short films via MagicKoi.",
+  "version": "1.0.0",
+  "owner": {
+    "name": "MagicKoi"
+  },
+  "plugins": [
+    {
+      "name": "magickoi",
+      "source": "./plugins/magickoi",
+      "description": "Turn product photos into studio shots, video ads, UGC clips, and multi-shot short films. Generate and edit images, videos, consistent characters, voiceovers, voice cloning, lip-sync, music, captions and background removal via MagicKoi.",
+      "version": "0.6.0",
+      "author": {
+        "name": "MagicKoi",
+        "email": "support@magickoi.com",
+        "url": "https://magickoi.com"
+      },
+      "repository": "https://github.com/exdg666/magickoi-marketplace",
+      "homepage": "https://magickoi.com",
+      "license": "MIT",
+      "category": "creative"
+    }
+  ]
+}

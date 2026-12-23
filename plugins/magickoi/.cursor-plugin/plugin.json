@@ -1,0 +1,24 @@
+{
+  "name": "magickoi",
+  "displayName": "MagicKoi",
+  "version": "0.6.0",
+  "description": "Generate and edit on-brand images, videos, voiceovers, lip-sync talking clips, music and multi-shot films via MagicKoi.",
+  "author": {
+    "name": "MagicKoi",
+    "email": "support@magickoi.com"
+  },
+  "homepage": "https://magickoi.com",
+  "repository": "https://github.com/exdg666/magickoi-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "magickoi",
+    "ai-media",
+    "image-generation",
+    "video-generation",
+    "video-ads",
+    "ugc-ads",
+    "voiceover",
+    "lip-sync",
+    "short-film"
+  ]
+}

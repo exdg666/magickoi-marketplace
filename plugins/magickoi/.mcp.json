@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "magickoi": {
+      "type": "http",
+      "url": "https://magickoi.com/mcp"
+    }
+  }
+}
